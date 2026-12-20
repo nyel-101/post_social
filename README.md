@@ -5,6 +5,7 @@ A project repository for post_social.
 ## Project Structure
 
 - `LICENSE`
+- `README.md`
 - `furry/`
 - `fury/`
 - `post_social.py`
